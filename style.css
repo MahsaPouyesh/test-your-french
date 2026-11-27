@@ -1,0 +1,261 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e8e5ff, #dceeff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.home-page {
+    width: 90%;
+    max-width: 750px;
+    padding: 65px 40px;
+    text-align: center;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(50, 50, 100, 0.12);
+}
+
+/* Main Title */
+h1 {
+    font-size: 42px;
+    color: #5146a5;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+/* Subtitle */
+h2 {
+    font-size: 23px;
+    color: #7771b9;
+    margin-bottom: 25px;
+}
+
+/* Description */
+p {
+    font-size: 17px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* Start Button */
+button {
+    background: #6658c8;
+    color: white;
+    border: none;
+    padding: 16px 45px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #44369e;
+    transform: translateY(-3px);
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.levels {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.level-button {
+    min-width: 85px;
+    padding: 15px 25px;
+    font-size: 20px;
+}
+
+.lesson-page {
+    width: 90%;
+    max-width: 800px;
+    padding: 45px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(50, 50, 100, 0.12);
+    text-align: center;
+}
+
+.lesson-page h1 {
+    font-size: 36px;
+}
+
+.lesson-page h2 {
+    margin-top: 15px;
+}
+
+.lesson-text {
+    background: #f5f3ff;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 25px 0;
+    text-align: left;
+}
+
+.lesson-text p {
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.lesson-text p:last-child {
+    margin-bottom: 0;
+}
+
+.quiz-page,
+.result-page {
+    width: 90%;
+    max-width: 800px;
+    padding: 45px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(50, 50, 100, 0.12);
+    text-align: center;
+}
+
+.quiz-page h2 {
+    color: #5146a5;
+    margin: 25px 0;
+}
+
+#question-number {
+    color: #7771b9;
+    font-weight: bold;
+}
+
+.answer-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.answer-options button {
+    width: 100%;
+    background: #f0edff;
+    color: #5146a5;
+    border: 2px solid #e0dcff;
+}
+
+.answer-options button:hover {
+    background: #ddd7ff;
+}
+
+.answer-options button:disabled {
+    cursor: default;
+    transform: none;
+    opacity: 1;
+}
+
+.answer-options button.correct {
+    background: #d9f5e5;
+    border-color: #55b77a;
+    color: #176b39;
+}
+
+.answer-options button.wrong {
+    background: #ffe0e0;
+    border-color: #e77b7b;
+    color: #a32c2c;
+}
+
+#feedback {
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+#next-button {
+    margin-top: 10px;
+}
+
+.progress-container {
+    width: 100%;
+    height: 10px;
+    background: #eeeaff;
+    border-radius: 20px;
+    margin: 20px 0 30px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #6658c8, #a69cf5);
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+.level-label {
+    display: inline-block;
+    background: #eee8ff;
+    color: #7041c5;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 10px 0 20px;
+}
+/* Responsive base settings */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+button {
+    max-width: 100%;
+    cursor: pointer;
+}
+/* Responsive page layouts */
+
+.home-page,
+.lesson-page,
+.quiz-page,
+.result-page {
+    width: 100%;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 35px;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+    .home-page,
+    .lesson-page,
+    .quiz-page,
+    .result-page {
+        padding: 45px;
+    }
+}

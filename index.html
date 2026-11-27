@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Your French</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="home-page" id="home-page">
+        <h1>TEST YOUR FRENCH</h1>
+        <h2>Mental Health Edition</h2>
+        <p>Discover mental health topics, improve your French, and test your knowledge!</p>
+        <button id="start-button">START GAME</button>
+    </main>
+
+    <main class="home-page" id="level-page" hidden>
+        <h1>CHOOSE YOUR LEVEL</h1>
+        <p>Select your French language level to begin.</p>
+
+        <div class="levels">
+            <button class="level-button">A1</button>
+            <button class="level-button">A2</button>
+            <button class="level-button">B1</button>
+            <button class="level-button">B2</button>
+        </div>
+    </main>
+
+    <main class="lesson-page" id="lesson-page" hidden>
+        <h1>L'ANXIÉTÉ</h1>
+        <p class="level-label" id="level-label"></p>
+        <p class="reading-time">⏱ Estimated reading time: 2 minutes</p>
+        <h2>Comprendre ses émotions</h2>
+        <div class="lesson-text">
+                <p class="lesson-text" id="lesson-text"></p>
+        </div>
+        <button id="quiz-button">START QUIZ</button>
+    </main>
+
+<main class="quiz-page" id="quiz-page" hidden>
+
+    <h1>TEST YOUR KNOWLEDGE</h1>
+
+    <p id="question-number">Question 1 of 3</p>
+    
+<div class="progress-container">
+    <div class="progress-bar" id="progress-bar"></div>
+</div>
+
+
+    <h2 id="question-text"></h2>
+
+    <div id="answer-options" class="answer-options"></div>
+
+    <p id="feedback"></p>
+
+    <button id="next-button" hidden>NEXT QUESTION</button>
+
+</main>
+
+<main class="result-page" id="result-page" hidden>
+
+    <h1>YOUR RESULTS</h1>
+
+    <h2 id="final-score"></h2>
+
+    <p>Keep learning and improving your French!</p>
+
+    <button onclick="location.reload()">PLAY AGAIN</button>
+
+</main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
